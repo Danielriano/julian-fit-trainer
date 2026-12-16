@@ -35,8 +35,9 @@ Las etiquetas (`40% fundadores`, `12% · JULIAN2026`) solo aparecen donde hay un
 | Botón | Destino |
 |---|---|
 | Preventa Ciudad del Río | trainingathleticclub.com/embajadores/julian-trainer |
-| Asesoría personal VIP | dash.fitmewise.com (mismo enlace que el VIP trimestral) |
-| Plan Mensual | dash.fitmewise.com (registro `…-4838`), justo después del VIP |
+| Plan Mensual Basic | admin.fitmewise.com (registro `rhoqaqeu…`) |
+| Plan Trimestral Premium | admin.fitmewise.com (registro `njoeuul7…`) |
+| Plan Semestral Elite | admin.fitmewise.com (registro `jv1tj2fh…`) |
 | Reprograma tu cerebro — Mujeres | pay.hotmart.com/B106990362O (40% fundadores) |
 | Reprograma tu cerebro — Hombres | pay.hotmart.com/B106989870G (40% fundadores) |
 | Suplementos Applied Nutrition | fuentesdistribution.com (12%, código JULIAN2026) |
@@ -49,6 +50,8 @@ Las etiquetas (`40% fundadores`, `12% · JULIAN2026`) solo aparecen donde hay un
 
 ## Enlaces retirados
 
+**Asesoría personal VIP y Plan Mensual** (retirados el 16 de diciembre de 2026, a pedido de Julian). Apuntaban al Fitmewise viejo (`dash.fitmewise.com/…/69ea897391325-4795` y `…-4838`). Los reemplazan los tres planes del Fitmewise nuevo: Mensual Basic, Trimestral Premium y Semestral Elite, en ese orden y en el mismo lugar. Si vuelven: `git log -S "69ea897391325-4795"`.
+
 **Training Athletic Club** (retirado el 9 de agosto de 2026, a pedido de Julian). Abría un chat a wa.me/573245505232 con el mensaje de inscripción ya escrito y llevaba etiqueta `46% OFF`. Si vuelve, el bloque completo está en el historial: `git log -S "Training Athletic Club"`.
 
 Al quitar el botón también salieron sus rastros: la mención a "Athletic Club" en las dos meta descriptions y el pendiente sobre si el `46% OFF` seguía teniendo sentido. El evento `ClicEnlace` del píxel no hubo que tocarlo — saca el nombre del texto del propio botón, así que desapareció solo.
@@ -56,7 +59,7 @@ Al quitar el botón también salieron sus rastros: la mención a "Athletic Club"
 ## Preventa Ciudad del Río
 
 Promo temporal, pedida por Julian el 1 de septiembre de 2026. Va de primera y se
-lleva el `boton--fuerte`, que hasta ahora tenía la Asesoría personal VIP: la
+lleva el `boton--fuerte`, que hasta entonces tenía la Asesoría personal VIP: la
 página mantiene un solo botón sólido para que ese peso siga significando algo.
 
 El 10 de septiembre el destino cambió de `dash.fitmewise.com/campaign/6a95ef3a78bb0`
@@ -64,7 +67,8 @@ a la página de embajador de Julian en Training Athletic Club
 (`trainingathleticclub.com/embajadores/julian-trainer`).
 
 Cuando la preventa cierre: borrar el bloque del `index.html` y devolverle la
-clase `boton--fuerte` al botón de Asesoría personal VIP.
+clase `boton--fuerte` al Plan Trimestral Premium (el VIP salió el 16 de
+diciembre de 2026 y el Trimestral Premium ocupa su lugar).
 
 ## Oferta de fundadores
 
@@ -80,7 +84,7 @@ Dos herramientas, cada una para algo distinto:
 
 Además del `PageView`, se registra un evento **`ClicEnlace`** cada vez que alguien toca un botón, con:
 
-- `enlace` — el texto del botón (ej. "Asesoría personal VIP")
+- `enlace` — el texto del botón (ej. "Plan Trimestral Premium")
 - `sitio` — el dominio
 
 Eso es lo que dice qué producto vende. El nombre sale del texto del propio botón, así que **al añadir enlaces nuevos no hay que tocar el script**.
