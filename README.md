@@ -34,7 +34,7 @@ Las etiquetas (`40% fundadores`, `12% · JULIAN2026`) solo aparecen donde hay un
 
 | Botón | Destino |
 |---|---|
-| Preventa Ciudad del Río | trainingathleticclub.com/embajadores/julian-trainer |
+| Preventa Sede Los Colores | admin.fitmewise.com (registro `7o6gwg3a…`, plan Founders Waiting List) |
 | Plan Mensual Basic | admin.fitmewise.com (registro `rhoqaqeu…`) |
 | Plan Trimestral Premium | admin.fitmewise.com (registro `njoeuul7…`) |
 | Plan Semestral Elite | admin.fitmewise.com (registro `jv1tj2fh…`) |
@@ -56,9 +56,14 @@ Las etiquetas (`40% fundadores`, `12% · JULIAN2026`) solo aparecen donde hay un
 
 Al quitar el botón también salieron sus rastros: la mención a "Athletic Club" en las dos meta descriptions y el pendiente sobre si el `46% OFF` seguía teniendo sentido. El evento `ClicEnlace` del píxel no hubo que tocarlo — saca el nombre del texto del propio botón, así que desapareció solo.
 
-## Preventa Ciudad del Río
+## Preventa Sede Los Colores
 
-Promo temporal, pedida por Julian el 1 de septiembre de 2026. Va de primera y se
+El 17 de diciembre de 2026 reemplazó a la Preventa Ciudad del Río, que cerró:
+mismo lugar (primera) y mismo `boton--fuerte`. Lleva al registro del Fitmewise
+nuevo (`admin.fitmewise.com/registro/cliente/7o6gwg3atpob1jgetvowmkgvkldffiby?s=hgspukxmspwqzjun`), plan "Founders (Waiting List)",
+89.900 COP en cuotas. Si Ciudad del Río vuelve: `git log -S "Preventa Ciudad del Río"`.
+
+Historia del espacio: la Preventa Ciudad del Río fue una promo temporal, pedida por Julian el 1 de septiembre de 2026. Va de primera y se
 lleva el `boton--fuerte`, que hasta entonces tenía la Asesoría personal VIP: la
 página mantiene un solo botón sólido para que ese peso siga significando algo.
 
